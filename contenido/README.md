@@ -8,11 +8,20 @@ Sistema de publicación diaria para las cuentas **Portside**, **Universo 404** y
 contenido/
   marcas/            Guía maestra de cada marca (la fuente de verdad: tono, datos, reglas)
     portside.md
-    universo-404.md  (pendiente)
-    ficctura.md      (pendiente)
-  material/          Fotos y videos reales que sube el equipo, por marca (pendiente)
+    universo-404.md
+    ficctura.md
   <marca>/AAAA-MM-DD.md   Propuestas del día: texto en pantalla, copy ES/EN, CTA, material necesario
 ```
+
+## Material real (Google Drive)
+
+El equipo sube fotos y videos a estas carpetas, y de ahí sale cada propuesta:
+
+| Marca | Carpeta | ID |
+|---|---|---|
+| Portside | PORTSIDE / Fotos y Videos | `108jXSMXDZna63LfxNdVX02qguoiICg6t` |
+| Universo 404 | Universo y Ficctura / Fotos y Videos / Universo 404 | `1aCyYEK-ERKccud1wMK59rAPAB4YmDdCC` |
+| Ficctura | Universo y Ficctura / Fotos y Videos / Ficctura | `1fP99B2f3mubDlnVqLbmrZ5VcOLZCOoy7` |
 
 ## Flujo diario
 
